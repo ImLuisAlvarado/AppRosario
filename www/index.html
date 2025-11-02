@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es-mx">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rosario</title>
+    <meta name="author" content="Luis Alvarado">
+    <meta name="description" content="Una aplicación de rosario para mi mamá.">
+    <link rel="icon" type="image/png" href="img/Virgencita-De-Guadalupe-No-Background.png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+
+</head>
+<body>
+
+    <section class="reproductor-musica">
+        <h1>Titulo</h1>
+        <p>Nombre</p>
+        <audio id="cancion">
+            <source src="" type="audio/mpeg"/>
+        </audio>
+        <input type="range" value="0" id="progreso"/>
+        
+        <div class="controles">    
+            <button class="atras control">
+                <i class="bi bi-rewind-fill"></i>
+            </button>
+            <button class="boton-reproducir-pausar iconoControl">
+                <i class="bi bi-play-fill" id="iconoControl"></i>
+            </button>
+            <button class="adelante control">
+                <i class="bi bi-fast-forward-fill"></i>
+            </button>
+        </div>
+    </section>
+
+
+    <button id="boton-abrir-barra" class="boton-abrir-barra control">
+        <i class="bi bi-collection-play-fill"></i>
+    </button>
+
+    <div id="barra-inferior" class="barra-inferior">
+        <button id="boton-cerrar-barra" class="boton-cerrar-barra iconoControl">
+            <i class="bi bi-x-lg"></i>
+        </button>
+        <h2>Más audios</h2>
+        
+        <section id="rosarios-list">
+            <h3>Rosarios</h3>
+            
+            <ul class="lista-audios">
+
+                <li class="item-audio" data-audio-src="rosario-completo.mp3">
+                    <div class="info-audio">
+                        <i class="bi bi-mic-fill"></i>
+                        <p class="titulo-audio">Rosario Completo (Audio 1)</p>
+                    </div>
+                    <span class="duracion">30:15 min</span>
+                </li>
+
+            </ul>
+        </section>
+
+        <section class="seccion-oraciones">
+            <h3>Cenaculo</h3>
+            <ul class="lista-audios">
+                <li class="item-audio" data-audio-src="la-salve.mp3">
+                    <div class="info-audio">
+                        <i class="bi bi-book"></i>
+                        <p class="titulo-audio">Divino silenciamiento</p>
+                    </div>
+                    <span class="duracion">0:45 min</span>
+                </li>
+            </ul>
+        </section>
+
+        <section class="seccion-otros">
+            <h3>Otros audios</h3>
+            <ul class="lista-audios">
+                <li class="item-audio" data-audio-src="la-salve.mp3">
+                    <div class="info-audio">
+                        <i class="bi bi-book"></i>
+                        <p class="titulo-audio">Divino silenciamiento</p>
+                    </div>
+                    <span class="duracion">0:45 min</span>
+                </li>
+        
+    </div>
+</body>
+</html>

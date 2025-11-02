@@ -1,0 +1,36 @@
+# ------------------------------------
+# 1. DEPENDENCIAS Y PAQUETES
+# ------------------------------------
+/node_modules
+/package-lock.json
+
+# ------------------------------------
+# 2. CARPETAS DE BUILD Y PLATAFORMAS (Capacitor/Cordova)
+# ------------------------------------
+# El contenido de estas carpetas se genera automáticamente.
+# Solo se sube la carpeta 'www' si es la fuente del código.
+# Si el código fuente es la raíz (app.js, index.html, etc.) y 'www' es la copia de distribución, deberías ignorarla.
+# Basado en tu estructura, voy a ignorar las carpetas de las plataformas:
+/android
+/ios
+
+# ------------------------------------
+# 3. ARCHIVOS DE SISTEMA OPERATIVO Y VS CODE
+# ------------------------------------
+# Archivos de configuración de VS Code
+.vscode/
+
+# Archivos temporales de macOS
+.DS_Store
+
+# ------------------------------------
+# 4. IDEs (IntelliJ/Android Studio)
+# ------------------------------------
+# La carpeta de configuración de IntelliJ (.idea)
+.idea/
+
+# ------------------------------------
+# 5. Archivos de registro y log
+# ------------------------------------
+*.log
+npm-debug.log*
